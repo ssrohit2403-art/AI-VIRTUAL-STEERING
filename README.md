@@ -1,3 +1,4 @@
+<img width="1536" height="1024" alt="ChatGPT Image Aug 25, 2026, 08_49_41 PM" src="https://github.com/user-attachments/assets/553ec140-82cd-40db-8b7d-3680d0379500" />
 # VisionDrive — Webcam-Based Virtual Steering System
 
 **VisionDrive** is a real-time, computer-vision-based virtual steering system that allows users to control racing games using natural hand movements captured through a standard webcam.
